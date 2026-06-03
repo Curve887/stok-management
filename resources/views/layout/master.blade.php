@@ -16,12 +16,13 @@
 
 <body>
   <div>
-    @include('layout.sidebar')
+    @include('layout.sidebar-inventory')
 
     <div id="content" class="position-relative h-100">
       @include('layout.navbar')
 
       <div class="custom-container">
+        @include('components.alert')
         @yield('content')
       </div>
     </div>

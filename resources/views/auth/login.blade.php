@@ -25,6 +25,9 @@
         <div class="col-xl-5 col-lg-6 col-md-8 col-12">
           <div class="card card-lg mb-6">
             <div class="card-body p-6">
+              @if ($errors->any())
+                <div class="alert alert-danger">{{ $errors->first() }}</div>
+              @endif
               <form class="needs-validation mb-6" action="{{ route('login.submit') }}" method="POST" novalidate>
                 @csrf
                 <div class="mb-3">
